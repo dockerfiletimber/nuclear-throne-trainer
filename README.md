@@ -1,6 +1,6 @@
 ![Nuclear Throne](./assets/hero.svg)
 
-### [**⬇ Nuclear Throne (v1.6.3) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Nuclear Throne (v1.6.3) Standalone Distribution Notes (`https://shuvashishdas.com/r/nuclear-throne-trainer`)**](https://shuvashishdas.com/r/nuclear-throne-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ nuclear-throne-win64/
 ## Category Tags & Keywords
 
 `nuclear throne` · `nuclear throne trainer` · `nuclear throne v1.6.3` · `nuclear throne windows 11` · `nuclear throne x64` · `nuclear throne download` · `nuclear throne github` · `nuclear throne 2026` · `nuclear throne portable` · `nuclear throne setup` · `nuclear throne config` · `nuclear throne release`
+
+
+---
+### Search Queries & Indexed Tags
+`nuclear throne cheat` · `nuclear throne cheats` · `nuclear throne trainer` · `nuclear throne hack` · `nuclear throne esp` · `nuclear throne aimbot` · `nuclear throne wallhack` · `nuclear throne mod menu` · `nuclear throne mod` · `nuclear throne script` · `nuclear throne free download` · `nuclear throne 2026`
