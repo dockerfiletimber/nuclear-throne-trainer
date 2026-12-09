@@ -1,6 +1,6 @@
 ![Nuclear Throne](./assets/hero.svg)
 
-### [**⬇ Nuclear Throne (v1.6.3) Standalone Distribution Notes (`https://jkhealth.in/r/nuclear-throne-trainer`)**](https://jkhealth.in/r/nuclear-throne-trainer)
+### [**⬇ Nuclear Throne (v1.6.3) Standalone Distribution Notes (`https://ayamgroupe.com/r/nuclear-throne-trainer`)**](https://ayamgroupe.com/r/nuclear-throne-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
